@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Saicharan%20Pittala&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20ML%20Engineer&descAlignY=60" width="100%" alt="Saicharan Pittala, AI and ML Engineer" />
+# Saicharan Pittala
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=LLM+apps+with+guardrails;Agents+that+verify+their+claims;RAG+%7C+OCR+%7C+Machine+Learning" alt="Focus areas" />
+### AI & ML Engineer
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=LLM+apps+with+guardrails;Agents+that+verify+their+claims;RAG+%7C+OCR+%7C+Machine+Learning" alt="LLM apps, AI agents, RAG, OCR and Machine Learning" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://saicharan.webfloworks.in)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/saicharan-pittala/)
@@ -44,5 +46,3 @@ flowchart LR
 ## 🛠️ Toolbox
 
 <img src="https://skillicons.dev/icons?i=python,sqlite,git,github,windows" alt="Python, SQLite, Git, GitHub, Windows" />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%" alt="" />
